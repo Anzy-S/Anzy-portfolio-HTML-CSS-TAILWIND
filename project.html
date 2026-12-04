@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Home | Anzy</title>
+
+    <!-- link CSS -->
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.png" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Animate CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav_logo">
+        <img src="./Assets/anzy new logo.jpeg" alt="anzy logo" />
+      </div>
+      <!-- <a href="index.html" class="logo">ANZY<span>.</span></a> -->
+
+      <div class="nav-links">
+        <a href="./index.html" class="active">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./skill.html">Skills</a>
+        <a href="./project.html">Projects</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <main class="inner-page px-6 md:px-16">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <p class="text-purple-400 tracking-widest uppercase">My work</p>
+        <h1 class="text-4xl md:text-5xl font-bold mt-3">My Projects</h1>
+        <p class="text-slate-400 mt-5">
+          Some of the projects I have worked on and practiced.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <img
+              src="https://dl-file.cyberlink.com/web/upload-file/faceMe/20250328013432507_img.webp"
+              alt="Access s/m"
+            />
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-3">Smart Access Control System</h2>
+            <p class="text-slate-400 text-sm leading-7 mb-5">
+              A project that combines face recognition and RFID authentication
+              to control access to a secured area.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">OpenCV</span>
+              <span class="project-tag">Raspberry Pi</span>
+              <span class="project-tag">RFID</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <img
+              src="https://t4.ftcdn.net/jpg/07/55/20/95/360_F_755209501_KcznmUSRDSkV5QbvScnZZF4gQOXq0tgL.jpg"
+              alt="E-Voting"
+            />
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-3">E-Voting Platform</h2>
+            <p class="text-slate-400 text-sm leading-7 mb-5">
+              A web-based voting platform designed to support a simple digital
+              voting process with one-vote-per-user logic.
+            </p>
+            <div class="flex flex-wrap gap-2" data-aos="fade-up">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">Web Development</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <img
+              src="https://wpdevart.com/wp-content/uploads/2025/04/screnres1.jpg"
+              alt="rest"
+            />
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold mb-3">Restaurant Website</h2>
+            <p class="text-slate-400 text-sm leading-7 mb-5">
+              A restaurant website interface created to practice webpage
+              layouts, navigation and styling.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="text-center py-7 border-t border-slate-800">
+      <p class="text-purple-300 text-sm fw-2">
+        Designed & built by Anzy @ 2026
+      </p>
+      <div class="top mt-5 text-gray-500">
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
